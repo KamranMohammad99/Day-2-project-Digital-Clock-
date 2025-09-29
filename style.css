@@ -1,0 +1,10 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #282c34;
+  color: #61dafb;
+  font-family: Arial, sans-serif;
+  font-size: 3rem;
+}
